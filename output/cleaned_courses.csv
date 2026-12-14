@@ -1,0 +1,8 @@
+course_id,title,category,level,instructor
+C101,Python Fundamentals,Programming,Beginner,A. Rao
+C102,Data Analysis with Pandas,Data Science,Intermediate,S. Iyer
+C103,PySpark Essentials,Data Science,Intermediate,S. Iyer
+C104,SQL for Beginners,Databases,Beginner,M. Khan
+C105,Web Development Basics,Programming,Beginner,P. Nair
+C106,Machine Learning Intro,Data Science,Advanced,R. Das
+C107,Cloud Computing 101,Cloud,Beginner,T. Singh

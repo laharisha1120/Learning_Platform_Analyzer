@@ -1,0 +1,11 @@
+2026-12-14 16:21:34,518 | ERROR   | courses[8] rejected: duplicate course_id 'C101' | {'course_id': 'C101', 'title': 'Python Fundamentals (copy)', 'category': 'Programming', 'level': 'beginner', 'instructor': 'A. Rao'}
+2026-12-14 16:21:34,518 | ERROR   | learners[26] rejected: invalid email 'not-an-email' | {'learner_id': 'L026', 'name': 'Bad Email', 'email': 'not-an-email'}
+2026-12-14 16:21:34,518 | ERROR   | learners[27] rejected: missing email | {'learner_id': 'L027', 'name': 'No Email', 'email': ''}
+2026-12-14 16:21:34,518 | ERROR   | enrolments[75] rejected: duplicate enrolment L011 in C106 | {'learner_id': 'L011', 'course_id': 'C106', 'enrol_date': '2025-02-02', 'progress': 40, 'rating': None}
+2026-12-14 16:21:34,518 | ERROR   | enrolments[76] rejected: missing course_id | {'learner_id': 'L003', 'course_id': '', 'enrol_date': '2025-02-03', 'progress': 30, 'rating': None}
+2026-12-14 16:21:34,518 | ERROR   | enrolments[77] rejected: unknown course_id 'C999' | {'learner_id': 'L004', 'course_id': 'C999', 'enrol_date': '2025-02-03', 'progress': 30, 'rating': None}
+2026-12-14 16:21:34,518 | ERROR   | enrolments[78] rejected: progress must be between 0 and 100, got 140.0 | {'learner_id': 'L002', 'course_id': 'C104', 'enrol_date': '2025-03-03', 'progress': 140, 'rating': None}
+2026-12-14 16:21:34,518 | ERROR   | enrolments[79] rejected: progress must be between 0 and 100, got -5.0 | {'learner_id': 'L001', 'course_id': 'C105', 'enrol_date': '2025-03-04', 'progress': -5, 'rating': None}
+2026-12-14 16:21:34,518 | ERROR   | enrolments[80] rejected: invalid date '31/02/2025' (expected YYYY-MM-DD) | {'learner_id': 'L001', 'course_id': 'C106', 'enrol_date': '31/02/2025', 'progress': 20, 'rating': None}
+2026-12-14 16:21:34,518 | ERROR   | enrolments[81] rejected: unknown learner_id 'L026' | {'learner_id': 'L026', 'course_id': 'C101', 'enrol_date': '2025-03-05', 'progress': 20, 'rating': None}
+2026-12-14 16:21:34,519 | INFO    | cleaned: 7 courses, 25 learners, 74 enrolments, 10 rejected

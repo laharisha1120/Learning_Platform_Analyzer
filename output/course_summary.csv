@@ -1,0 +1,8 @@
+rank,course_id,title,category,enrolments,completed,completion_rate,avg_progress,avg_rating
+1,C101,Python Fundamentals,Programming,20,6,30.0,66.2,4.11
+2,C102,Data Analysis with Pandas,Data Science,12,5,41.7,57.9,3.75
+3,C104,SQL for Beginners,Databases,12,3,25.0,59.2,4.1
+4,C106,Machine Learning Intro,Data Science,10,7,70.0,97.0,4.0
+5,C105,Web Development Basics,Programming,10,3,30.0,57.0,4.0
+6,C103,PySpark Essentials,Data Science,10,2,20.0,58.5,3.67
+7,C107,Cloud Computing 101,Cloud,0,0,0.0,0.0,

@@ -1,0 +1,840 @@
+{
+  "courses": [
+    {
+      "course_id": "C101",
+      "title": "Python Fundamentals",
+      "category": "programming",
+      "level": "beginner",
+      "instructor": "A. Rao"
+    },
+    {
+      "course_id": "C102",
+      "title": "Data Analysis with Pandas",
+      "category": "Data Science",
+      "level": "intermediate",
+      "instructor": "S. Iyer"
+    },
+    {
+      "course_id": "C103",
+      "title": "PySpark Essentials",
+      "category": "Data Science",
+      "level": "intermediate",
+      "instructor": "S. Iyer"
+    },
+    {
+      "course_id": "C104",
+      "title": "SQL for Beginners",
+      "category": "Databases",
+      "level": "beginner",
+      "instructor": "M. Khan"
+    },
+    {
+      "course_id": "C105",
+      "title": "Web Development Basics",
+      "category": "Programming",
+      "level": "beginner",
+      "instructor": "P. Nair"
+    },
+    {
+      "course_id": "C106",
+      "title": "Machine Learning Intro",
+      "category": "Data Science",
+      "level": "advanced",
+      "instructor": "R. Das"
+    },
+    {
+      "course_id": "C107",
+      "title": "Cloud Computing 101",
+      "category": "Cloud",
+      "level": "beginner",
+      "instructor": "T. Singh"
+    },
+    {
+      "course_id": "C101",
+      "title": "Python Fundamentals (copy)",
+      "category": "Programming",
+      "level": "beginner",
+      "instructor": "A. Rao"
+    }
+  ],
+  "learners": [
+    {
+      "learner_id": "L001",
+      "name": "Aarav Learner",
+      "email": "aarav1@example.com"
+    },
+    {
+      "learner_id": "L002",
+      "name": "Diya Learner",
+      "email": "diya2@example.com"
+    },
+    {
+      "learner_id": "L003",
+      "name": "Kabir Learner",
+      "email": "kabir3@example.com"
+    },
+    {
+      "learner_id": "L004",
+      "name": "Isha Learner",
+      "email": "isha4@example.com"
+    },
+    {
+      "learner_id": "L005",
+      "name": "Rohan Learner",
+      "email": "rohan5@example.com"
+    },
+    {
+      "learner_id": "L006",
+      "name": "Meera Learner",
+      "email": "meera6@example.com"
+    },
+    {
+      "learner_id": "L007",
+      "name": "Vikram Learner",
+      "email": "vikram7@example.com"
+    },
+    {
+      "learner_id": "L008",
+      "name": "Ananya Learner",
+      "email": "ananya8@example.com"
+    },
+    {
+      "learner_id": "L009",
+      "name": "Arjun Learner",
+      "email": "arjun9@example.com"
+    },
+    {
+      "learner_id": "L010",
+      "name": "Sneha Learner",
+      "email": "sneha10@example.com"
+    },
+    {
+      "learner_id": "L011",
+      "name": "Karan Learner",
+      "email": "karan11@example.com"
+    },
+    {
+      "learner_id": "L012",
+      "name": "Priya Learner",
+      "email": "priya12@example.com"
+    },
+    {
+      "learner_id": "L013",
+      "name": "Neel Learner",
+      "email": "neel13@example.com"
+    },
+    {
+      "learner_id": "L014",
+      "name": "Tara Learner",
+      "email": "tara14@example.com"
+    },
+    {
+      "learner_id": "L015",
+      "name": "Dev Learner",
+      "email": "dev15@example.com"
+    },
+    {
+      "learner_id": "L016",
+      "name": "Riya Learner",
+      "email": "riya16@example.com"
+    },
+    {
+      "learner_id": "L017",
+      "name": "Sahil Learner",
+      "email": "sahil17@example.com"
+    },
+    {
+      "learner_id": "L018",
+      "name": "Nisha Learner",
+      "email": "nisha18@example.com"
+    },
+    {
+      "learner_id": "L019",
+      "name": "Om Learner",
+      "email": "om19@example.com"
+    },
+    {
+      "learner_id": "L020",
+      "name": "Pooja Learner",
+      "email": "pooja20@example.com"
+    },
+    {
+      "learner_id": "L021",
+      "name": "Yash Learner",
+      "email": "yash21@example.com"
+    },
+    {
+      "learner_id": "L022",
+      "name": "Kavya Learner",
+      "email": "kavya22@example.com"
+    },
+    {
+      "learner_id": "L023",
+      "name": "Raj Learner",
+      "email": "raj23@example.com"
+    },
+    {
+      "learner_id": "L024",
+      "name": "Lata Learner",
+      "email": "lata24@example.com"
+    },
+    {
+      "learner_id": "L025",
+      "name": "Zoya Learner",
+      "email": "zoya25@example.com"
+    },
+    {
+      "learner_id": "L026",
+      "name": "Bad Email",
+      "email": "not-an-email"
+    },
+    {
+      "learner_id": "L027",
+      "name": "No Email",
+      "email": ""
+    }
+  ],
+  "enrolments": [
+    {
+      "enrolment_id": "E0001",
+      "learner_id": "L011",
+      "course_id": "C106",
+      "enrol_date": "2025-05-27",
+      "progress": 100,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0002",
+      "learner_id": "L018",
+      "course_id": "C101",
+      "enrol_date": "2025-06-07",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0003",
+      "learner_id": "L002",
+      "course_id": "C101",
+      "enrol_date": "2025-05-03",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0004",
+      "learner_id": "L018",
+      "course_id": "C102",
+      "enrol_date": "2025-06-21",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0005",
+      "learner_id": "L021",
+      "course_id": "C103",
+      "enrol_date": "2025-01-13",
+      "progress": 60,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0006",
+      "learner_id": "L002",
+      "course_id": "C106",
+      "enrol_date": "2025-01-10",
+      "progress": 90,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0007",
+      "learner_id": "L014",
+      "course_id": "C101",
+      "enrol_date": "2025-01-18",
+      "progress": 60,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0008",
+      "learner_id": "L022",
+      "course_id": "C101",
+      "enrol_date": "2025-06-07",
+      "progress": 60,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0009",
+      "learner_id": "L012",
+      "course_id": "C101",
+      "enrol_date": "2025-07-02",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0010",
+      "learner_id": "L020",
+      "course_id": "C101",
+      "enrol_date": "2025-07-25",
+      "progress": 90,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0011",
+      "learner_id": "L011",
+      "course_id": "C102",
+      "enrol_date": "2025-05-08",
+      "progress": 25,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0012",
+      "learner_id": "L006",
+      "course_id": "C104",
+      "enrol_date": "2025-02-10",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0013",
+      "learner_id": "L017",
+      "course_id": "C103",
+      "enrol_date": "2025-03-20",
+      "progress": 0,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0014",
+      "learner_id": "L003",
+      "course_id": "C101",
+      "enrol_date": "2025-05-05",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0015",
+      "learner_id": "L016",
+      "course_id": "C102",
+      "enrol_date": "2025-07-19",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0016",
+      "learner_id": "L012",
+      "course_id": "C103",
+      "enrol_date": "2025-06-27",
+      "progress": 0,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0017",
+      "learner_id": "L003",
+      "course_id": "C106",
+      "enrol_date": "2025-05-24",
+      "progress": 100,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0018",
+      "learner_id": "L023",
+      "course_id": "C102",
+      "enrol_date": "2025-06-23",
+      "progress": 0,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0019",
+      "learner_id": "L013",
+      "course_id": "C105",
+      "enrol_date": "2025-03-12",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0020",
+      "learner_id": "L006",
+      "course_id": "C103",
+      "enrol_date": "2025-05-25",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0021",
+      "learner_id": "L010",
+      "course_id": "C101",
+      "enrol_date": "2025-02-28",
+      "progress": 10,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0022",
+      "learner_id": "L016",
+      "course_id": "C101",
+      "enrol_date": "2025-05-05",
+      "progress": 10,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0023",
+      "learner_id": "L014",
+      "course_id": "C105",
+      "enrol_date": "2025-03-22",
+      "progress": 10,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0024",
+      "learner_id": "L013",
+      "course_id": "C106",
+      "enrol_date": "2025-02-05",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0025",
+      "learner_id": "L008",
+      "course_id": "C104",
+      "enrol_date": "2025-01-09",
+      "progress": 0,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0026",
+      "learner_id": "L014",
+      "course_id": "C103",
+      "enrol_date": "2025-06-05",
+      "progress": 60,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0027",
+      "learner_id": "L023",
+      "course_id": "C105",
+      "enrol_date": "2025-06-28",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0028",
+      "learner_id": "L025",
+      "course_id": "C106",
+      "enrol_date": "2025-07-13",
+      "progress": 90,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0029",
+      "learner_id": "L013",
+      "course_id": "C102",
+      "enrol_date": "2025-05-07",
+      "progress": 10,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0030",
+      "learner_id": "L015",
+      "course_id": "C101",
+      "enrol_date": "2025-03-04",
+      "progress": 60,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0031",
+      "learner_id": "L001",
+      "course_id": "C103",
+      "enrol_date": "2025-06-20",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0032",
+      "learner_id": "L001",
+      "course_id": "C101",
+      "enrol_date": "2025-02-05",
+      "progress": 60,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0033",
+      "learner_id": "L021",
+      "course_id": "C101",
+      "enrol_date": "2025-03-16",
+      "progress": 60,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0034",
+      "learner_id": "L004",
+      "course_id": "C101",
+      "enrol_date": "2025-05-16",
+      "progress": 0,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0035",
+      "learner_id": "L004",
+      "course_id": "C104",
+      "enrol_date": "2025-07-27",
+      "progress": 50,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0036",
+      "learner_id": "L023",
+      "course_id": "C101",
+      "enrol_date": "2025-01-12",
+      "progress": 75,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0037",
+      "learner_id": "L005",
+      "course_id": "C104",
+      "enrol_date": "2025-01-21",
+      "progress": 90,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0038",
+      "learner_id": "L003",
+      "course_id": "C104",
+      "enrol_date": "2025-03-06",
+      "progress": 90,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0039",
+      "learner_id": "L012",
+      "course_id": "C104",
+      "enrol_date": "2025-06-11",
+      "progress": 90,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0040",
+      "learner_id": "L025",
+      "course_id": "C105",
+      "enrol_date": "2025-02-07",
+      "progress": 10,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0041",
+      "learner_id": "L024",
+      "course_id": "C101",
+      "enrol_date": "2025-01-09",
+      "progress": 50,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0042",
+      "learner_id": "L007",
+      "course_id": "C104",
+      "enrol_date": "2025-03-12",
+      "progress": 0,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0043",
+      "learner_id": "L008",
+      "course_id": "C102",
+      "enrol_date": "2025-03-20",
+      "progress": 75,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0044",
+      "learner_id": "L020",
+      "course_id": "C105",
+      "enrol_date": "2025-05-27",
+      "progress": 25,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0045",
+      "learner_id": "L013",
+      "course_id": "C104",
+      "enrol_date": "2025-02-14",
+      "progress": 0,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0046",
+      "learner_id": "L021",
+      "course_id": "C102",
+      "enrol_date": "2025-07-13",
+      "progress": 10,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0047",
+      "learner_id": "L024",
+      "course_id": "C106",
+      "enrol_date": "2025-07-05",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0048",
+      "learner_id": "L015",
+      "course_id": "C105",
+      "enrol_date": "2025-02-16",
+      "progress": 60,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0049",
+      "learner_id": "L022",
+      "course_id": "C106",
+      "enrol_date": "2025-02-05",
+      "progress": 90,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0050",
+      "learner_id": "L024",
+      "course_id": "C104",
+      "enrol_date": "2025-06-28",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0051",
+      "learner_id": "L007",
+      "course_id": "C105",
+      "enrol_date": "2025-02-07",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0052",
+      "learner_id": "L010",
+      "course_id": "C103",
+      "enrol_date": "2025-06-18",
+      "progress": 25,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0053",
+      "learner_id": "L002",
+      "course_id": "C105",
+      "enrol_date": "2025-03-27",
+      "progress": 0,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0054",
+      "learner_id": "L017",
+      "course_id": "C101",
+      "enrol_date": "2025-02-01",
+      "progress": 90,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0055",
+      "learner_id": "L015",
+      "course_id": "C104",
+      "enrol_date": "2025-06-06",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0056",
+      "learner_id": "L005",
+      "course_id": "C102",
+      "enrol_date": "2025-07-02",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0057",
+      "learner_id": "L011",
+      "course_id": "C104",
+      "enrol_date": "2025-06-26",
+      "progress": 90,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0058",
+      "learner_id": "L025",
+      "course_id": "C101",
+      "enrol_date": "2025-06-07",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0059",
+      "learner_id": "L009",
+      "course_id": "C101",
+      "enrol_date": "2025-01-18",
+      "progress": 90,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0060",
+      "learner_id": "L001",
+      "course_id": "C104",
+      "enrol_date": "2025-01-20",
+      "progress": 0,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0061",
+      "learner_id": "L015",
+      "course_id": "C103",
+      "enrol_date": "2025-05-23",
+      "progress": 90,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0062",
+      "learner_id": "L017",
+      "course_id": "C105",
+      "enrol_date": "2025-03-27",
+      "progress": 90,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0063",
+      "learner_id": "L004",
+      "course_id": "C102",
+      "enrol_date": "2025-03-08",
+      "progress": 100,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0064",
+      "learner_id": "L022",
+      "course_id": "C102",
+      "enrol_date": "2025-01-21",
+      "progress": 100,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0065",
+      "learner_id": "L009",
+      "course_id": "C105",
+      "enrol_date": "2025-05-04",
+      "progress": 75,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0066",
+      "learner_id": "L006",
+      "course_id": "C106",
+      "enrol_date": "2025-02-14",
+      "progress": 100,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0067",
+      "learner_id": "L017",
+      "course_id": "C102",
+      "enrol_date": "2025-05-11",
+      "progress": 75,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0068",
+      "learner_id": "L001",
+      "course_id": "C102",
+      "enrol_date": "2025-05-13",
+      "progress": 0,
+      "rating": null
+    },
+    {
+      "enrolment_id": "E0069",
+      "learner_id": "L011",
+      "course_id": "C103",
+      "enrol_date": "2025-03-04",
+      "progress": 90,
+      "rating": 3
+    },
+    {
+      "enrolment_id": "E0070",
+      "learner_id": "L008",
+      "course_id": "C106",
+      "enrol_date": "2025-01-09",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "enrolment_id": "E0071",
+      "learner_id": "L006",
+      "course_id": "C101",
+      "enrol_date": "2025-02-13",
+      "progress": 10,
+      "rating": 2
+    },
+    {
+      "enrolment_id": "E0072",
+      "learner_id": "L005",
+      "course_id": "C103",
+      "enrol_date": "2025-06-23",
+      "progress": 60,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0073",
+      "learner_id": "L011",
+      "course_id": "C101",
+      "enrol_date": "2025-01-03",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "enrolment_id": "E0074",
+      "learner_id": "L009",
+      "course_id": "C106",
+      "enrol_date": "2025-07-03",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "learner_id": "L011",
+      "course_id": "C106",
+      "enrol_date": "2025-02-02",
+      "progress": 40,
+      "rating": null
+    },
+    {
+      "learner_id": "L003",
+      "course_id": "",
+      "enrol_date": "2025-02-03",
+      "progress": 30,
+      "rating": null
+    },
+    {
+      "learner_id": "L004",
+      "course_id": "C999",
+      "enrol_date": "2025-02-03",
+      "progress": 30,
+      "rating": null
+    },
+    {
+      "learner_id": "L002",
+      "course_id": "C104",
+      "enrol_date": "2025-03-03",
+      "progress": 140,
+      "rating": null
+    },
+    {
+      "learner_id": "L001",
+      "course_id": "C105",
+      "enrol_date": "2025-03-04",
+      "progress": -5,
+      "rating": null
+    },
+    {
+      "learner_id": "L001",
+      "course_id": "C106",
+      "enrol_date": "31/02/2025",
+      "progress": 20,
+      "rating": null
+    },
+    {
+      "learner_id": "L026",
+      "course_id": "C101",
+      "enrol_date": "2025-03-05",
+      "progress": 20,
+      "rating": null
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "overall": {
+    "courses": 7,
+    "learners": 25,
+    "enrolments": 74,
+    "completed": 26,
+    "completion_rate": 35.1,
+    "avg_progress": 65.6,
+    "avg_rating": 3.97
+  },
+  "course_ranking": [
+    {
+      "rank": 1,
+      "course_id": "C101",
+      "title": "Python Fundamentals",
+      "category": "Programming",
+      "enrolments": 20,
+      "completed": 6,
+      "completion_rate": 30.0,
+      "avg_progress": 66.2,
+      "avg_rating": 4.11
+    },
+    {
+      "rank": 2,
+      "course_id": "C102",
+      "title": "Data Analysis with Pandas",
+      "category": "Data Science",
+      "enrolments": 12,
+      "completed": 5,
+      "completion_rate": 41.7,
+      "avg_progress": 57.9,
+      "avg_rating": 3.75
+    },
+    {
+      "rank": 3,
+      "course_id": "C104",
+      "title": "SQL for Beginners",
+      "category": "Databases",
+      "enrolments": 12,
+      "completed": 3,
+      "completion_rate": 25.0,
+      "avg_progress": 59.2,
+      "avg_rating": 4.1
+    },
+    {
+      "rank": 4,
+      "course_id": "C106",
+      "title": "Machine Learning Intro",
+      "category": "Data Science",
+      "enrolments": 10,
+      "completed": 7,
+      "completion_rate": 70.0,
+      "avg_progress": 97.0,
+      "avg_rating": 4.0
+    },
+    {
+      "rank": 5,
+      "course_id": "C105",
+      "title": "Web Development Basics",
+      "category": "Programming",
+      "enrolments": 10,
+      "completed": 3,
+      "completion_rate": 30.0,
+      "avg_progress": 57.0,
+      "avg_rating": 4.0
+    },
+    {
+      "rank": 6,
+      "course_id": "C103",
+      "title": "PySpark Essentials",
+      "category": "Data Science",
+      "enrolments": 10,
+      "completed": 2,
+      "completion_rate": 20.0,
+      "avg_progress": 58.5,
+      "avg_rating": 3.67
+    },
+    {
+      "rank": 7,
+      "course_id": "C107",
+      "title": "Cloud Computing 101",
+      "category": "Cloud",
+      "enrolments": 0,
+      "completed": 0,
+      "completion_rate": 0.0,
+      "avg_progress": 0.0,
+      "avg_rating": NaN
+    }
+  ],
+  "rejected_records": 10
+}

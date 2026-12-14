@@ -1,0 +1,51 @@
+==================================================================
+  ONLINE LEARNING PLATFORM - COURSE ANALYTICS REPORT
+  Generated: 2026-12-14
+==================================================================
+
+OVERALL
+  Courses        : 7
+  Learners       : 25
+  Enrolments     : 74
+  Completed      : 26  (35.1%)
+  Avg progress   : 65.6%
+  Avg rating     : 3.97
+
+COURSE RANKING (by enrolments)
+ rank course_id                     title     category  enrolments  completed  completion_rate  avg_progress  avg_rating
+    1      C101       Python Fundamentals  Programming          20          6             30.0          66.2        4.11
+    2      C102 Data Analysis with Pandas Data Science          12          5             41.7          57.9        3.75
+    3      C104         SQL for Beginners    Databases          12          3             25.0          59.2        4.10
+    4      C106    Machine Learning Intro Data Science          10          7             70.0          97.0        4.00
+    5      C105    Web Development Basics  Programming          10          3             30.0          57.0        4.00
+    6      C103        PySpark Essentials Data Science          10          2             20.0          58.5        3.67
+    7      C107       Cloud Computing 101        Cloud           0          0              0.0           0.0           -
+
+CATEGORY SUMMARY
+    category  enrolments  completed  completion_rate
+Data Science          32         14             43.8
+ Programming          30          9             30.0
+   Databases          12          3             25.0
+       Cloud           0          0              0.0
+
+MONTHLY ENROLMENT TREND
+  month  enrolments
+2025-01          12
+2025-02          12
+2025-03          12
+2025-04           0
+2025-05          14
+2025-06          15
+2025-07           9
+
+DATA QUALITY: 10 invalid record(s) rejected (details in output/processing.log)
+  - courses[8]: duplicate course_id 'C101'
+  - learners[26]: invalid email 'not-an-email'
+  - learners[27]: missing email
+  - enrolments[75]: duplicate enrolment L011 in C106
+  - enrolments[76]: missing course_id
+  - enrolments[77]: unknown course_id 'C999'
+  - enrolments[78]: progress must be between 0 and 100, got 140.0
+  - enrolments[79]: progress must be between 0 and 100, got -5.0
+  - enrolments[80]: invalid date '31/02/2025' (expected YYYY-MM-DD)
+  - enrolments[81]: unknown learner_id 'L026'

@@ -1,80 +1,221 @@
 # Online Learning Platform Data Analyzer
 
-Reads course, learner and enrolment data from JSON (optionally enriched from a public demo API),
-cleans and validates it, and reports course popularity, completion rates and rankings.
+## Project Overview
 
-## Features
-- Parses **courses, learners, enrolments** from one JSON file (`data/learning_data.json`)
-- **Regex validation** of email, course ID (`C101`) and learner ID (`L001`); date, progress (0–100) and rating (1–5) checks
-- Handles missing/inconsistent values: bad records are **rejected, logged** (`output/processing.log`) and the run continues
-- Whole-file problems (missing file, invalid JSON, empty dataset) give a clear error instead of a crash
-- `filter()` + `lambda` for course filtering, `map()` for completion flags, **Pandas `groupby`** for stats
-- Course ranking by enrolments, completion rate, average progress and rating; category summary
-- Saves cleaned data and summaries to **CSV and JSON**
-- Enhancements done: **charts**, **month-wise enrolment trend**, **menu to select a course**
-- Optional **API source** (`--api`): fetches demo users from JSONPlaceholder using `requests`
+The **Learning Platform Analyzer** is a Python-based data analysis application designed to analyze online learning platform data, including course enrolments, learner progress and course completion patterns.
 
-## Setup (VS Code)
-1. Open this folder in VS Code (`File > Open Folder`) and install the Python extension if prompted.
-2. In a terminal:
-   ```
-   python -m venv .venv
-   .venv\Scripts\activate        (Windows)      source .venv/bin/activate   (macOS/Linux)
-   pip install -r requirements.txt
-   ```
-3. `Ctrl+Shift+P` > *Python: Select Interpreter* > `.venv`.
+The application collects or reads learning data from JSON files or an API, validates and cleans the records, performs data analysis and generates useful reports to understand course popularity and learner performance.
 
-## Run
-| Task | Command |
+The project demonstrates Python programming, API integration, JSON processing, Pandas-based data analysis, data validation, logging and unit testing.
+
+## Project Objectives
+
+- Collect and process online learning platform data.
+- Read learning information from JSON files and API sources.
+- Validate learner details, email-like fields and required IDs.
+- Identify missing, invalid and inconsistent records.
+- Analyze course enrolments and learner completion patterns.
+- Identify popular courses and calculate completion statistics.
+- Generate cleaned datasets and analytical reports.
+- Maintain logs of processing errors and invalid records.
+
+## Technologies Used
+
+| Technology | Purpose |
 |---|---|
-| Interactive menu | `python main.py` (or F5 > *Learning: interactive menu*) |
-| Report + save all outputs | `python main.py --report` |
-| Different input file | `python main.py --data data/empty_data.json --report` |
-| Add learners from API (internet needed) | `python main.py --api --report` |
-| Unit tests | `python -m unittest discover -s tests -v` (or VS Code Testing panel) |
-| Regenerate sample data | `python scripts/generate_sample_data.py` |
+| Python 3 | Core programming language |
+| JSON | Input and output data handling |
+| Requests | API communication |
+| Pandas | Data cleaning and analysis |
+| Regular Expressions | Email and data validation |
+| Logging | Error tracking and processing logs |
+| Unittest | Automated testing |
+| Matplotlib | Data visualization, if enabled |
 
-Menu: 1 reload · 2 overall report · 3 course ranking · 4 course details · 5 filter courses · 6 monthly trend · 7 charts · 8 save outputs · 0 exit.
-If the API is unreachable the program says so and continues with the file data.
+## Project Features
 
-## Layout
+### Data Collection
+- Reads learning platform information from JSON files.
+- Supports API-based data collection through the API client.
+- Handles input data for courses, learners, enrolments and progress.
+
+### Data Validation
+- Validates required course and learner IDs.
+- Checks email-like fields.
+- Handles missing and inconsistent values.
+- Identifies invalid records and logs processing errors.
+
+### Data Processing
+- Parses course, learner, enrolment and progress information.
+- Cleans and organizes the collected data.
+- Handles duplicate and inconsistent records.
+- Uses Python functions and data-processing operations.
+
+### Data Analysis
+- Calculates course enrolment statistics.
+- Identifies popular courses.
+- Calculates learner completion rates.
+- Uses Pandas groupby operations for analytical summaries.
+- Generates course rankings and completion reports.
+
+### Reports and Outputs
+- Saves cleaned data to CSV or JSON files.
+- Generates analytical reports.
+- Maintains processing logs.
+- Stores generated outputs in the output directory.
+
+### Unit Testing
+- Tests data loading and processing.
+- Tests analytical calculations.
+- Tests validation functionality.
+- Handles invalid and empty input scenarios.
+
+## Project Structure
+
+```text
+Learning_Platform_Analyzer/
+│
+├── data/
+│   └── Input JSON datasets
+│
+├── output/
+│   └── Generated reports and cleaned data
+│
+├── scripts/
+│   └── Supporting scripts
+│
+├── src/
+│   └── learning/
+│       ├── __init__.py
+│       ├── analysis.py
+│       ├── api_client.py
+│       ├── charts.py
+│       ├── loader.py
+│       ├── logger.py
+│       ├── report.py
+│       └── validation.py
+│
+├── tests/
+│   ├── test_analysis.py
+│   ├── test_loader.py
+│   └── test_validation.py
+│
+├── .gitignore
+├── main.py
+├── README.md
+└── requirements.txt
 ```
-main.py                  entry point (menu + --report)
-src/learning/            validation, loader, analysis, report, charts, api_client, logger
-data/                    learning_data.json (with bad records), invalid_data.json, empty_data.json
-tests/                   31 unittest cases
-scripts/generate_sample_data.py
-output/                  cleaned_*.csv, course_summary.csv, monthly_enrolments.csv, summary.json,
-                         analytics_report.txt, charts (.png), processing.log
+
+## Installation and Setup
+
+### Prerequisites
+
+- Python 3.10 or above
+- Visual Studio Code
+- Git (for version control)
+
+### Step 1: Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-## Assignment test cases covered
-| Case | Handled in | Result |
-|---|---|---|
-| Invalid JSON | `loader.read_json` | `Cannot load data: ... not valid JSON` (use `data/invalid_data.json`) |
-| Missing course ID | `validation.course_id` | enrolment rejected + logged |
-| Duplicate enrolment | `loader.clean_dataset` | second (learner, course) pair rejected |
-| Progress < 0 or > 100 | `validation.progress` | rejected (-5 and 140 in sample) |
-| Empty dataset | `loader.load_dataset` | `dataset is empty` (use `data/empty_data.json`) |
-| Extra | invalid/missing email, unknown course/learner, bad date, duplicate course ID, course with no enrolments, month with no enrolments | tested in `tests/` |
+### Step 2: Navigate to the Project Directory
 
-## Sample results (`data/learning_data.json`)
-74 valid enrolments, 25 learners, 7 courses; 10 invalid records rejected.
-Most popular: Python Fundamentals. Best completion rate: Machine Learning Intro (70%).
-April 2025 has no enrolments and is shown as 0 in the trend.
-Full output: `output/analytics_report.txt`.
+```bash
+cd Learning_Platform_Analyzer
+```
 
-## Submission checklist
-- [x] Python source code – `src/learning/`, `main.py`
-- [x] Input JSON and cleaned output files – `data/`, `output/cleaned_*.csv`, `output/summary.json`
-- [x] README and API source details – this file (JSONPlaceholder, `src/learning/api_client.py`)
-- [x] Unit-test output and log file – `tests/`, `output/processing.log`
-- [x] Sample analytics report – `output/analytics_report.txt`
-- [ ] Screenshots – capture the menu and report screens when you run it in VS Code
+### Step 3: Create a Virtual Environment
 
-## Viva notes
-- Validators raise `ValidationError`; the loader catches it per record, so one bad row never stops the run.
-- An ID is only registered as "known" after the whole learner record passes validation, so enrolments of
-  rejected learners are rejected too.
-- `course_stats` starts from the course list (left join), so courses with no enrolments still appear with 0.
-- The API call is isolated in `api_client.py` and wrapped in `ApiError`; `map_users` is a pure function so it can be unit-tested without internet.
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate the Virtual Environment
+
+For Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### Step 5: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to Run the Project
+
+Execute the following command from the project root directory:
+
+```bash
+python main.py
+```
+
+The application processes the available learning platform data and generates the corresponding analytical results and reports.
+
+## Running Unit Tests
+
+Run the following command to execute the automated test suite:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The test suite covers data loading, analytical calculations and data validation.
+
+## Input and Output
+
+### Input Data
+
+The application works with learning platform information such as:
+
+- Course details
+- Learner information
+- Course enrolments
+- Learner progress
+- Completion information
+
+Input data can be provided through JSON files or a supported API source.
+
+### Generated Outputs
+
+The application generates relevant outputs, including:
+
+- Cleaned learning datasets
+- Course enrolment summaries
+- Course popularity rankings
+- Learner completion statistics
+- Analytical reports
+- Processing logs
+- Charts, if enabled
+
+Generated files are stored in the `output/` directory.
+
+## Error Handling and Validation
+
+The application handles different data-related errors, including:
+
+- Invalid JSON input
+- Missing course IDs
+- Duplicate enrolments
+- Progress values below 0 or above 100
+- Missing or inconsistent fields
+- Empty datasets
+- API or data-loading errors
+
+Logging is used to record processing errors and invalid records.
+
+## Conclusion
+
+The **Learning Platform Analyzer** provides a structured approach to understanding online learning platform data. By combining Python, JSON, API communication, Pandas and automated testing, the application helps analyze course popularity and learner completion patterns.
+
+This project demonstrates practical skills in data collection, data validation, data cleaning, analytics, reporting, error handling and software testing.
+
+---
+
+**Project:** Learning Platform Analyzer  
+**Language:** Python  
+**Repository:** GitHub

@@ -1,7 +1,5 @@
 # Online Learning Platform Data Analyzer
 
-HCL Placement Training – Capstone Project 3 (Python, JSON, Pandas, Requests, regex, logging, unittest).
-
 Reads course, learner and enrolment data from JSON (optionally enriched from a public demo API),
 cleans and validates it, and reports course popularity, completion rates and rankings.
 

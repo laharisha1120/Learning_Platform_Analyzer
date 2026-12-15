@@ -1,5 +1,7 @@
 # Online Learning Platform Data Analyzer
 
+# Surya Laharisha - 23211A05V1
+
 ## Project Overview
 
 The **Learning Platform Analyzer** is a Python-based data analysis application designed to analyze online learning platform data, including course enrolments, learner progress and course completion patterns.
@@ -156,16 +158,6 @@ python main.py
 
 The application processes the available learning platform data and generates the corresponding analytical results and reports.
 
-## Running Unit Tests
-
-Run the following command to execute the automated test suite:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-The test suite covers data loading, analytical calculations and data validation.
-
 ## Input and Output
 
 ### Input Data
@@ -193,20 +185,6 @@ The application generates relevant outputs, including:
 - Charts, if enabled
 
 Generated files are stored in the `output/` directory.
-
-## Error Handling and Validation
-
-The application handles different data-related errors, including:
-
-- Invalid JSON input
-- Missing course IDs
-- Duplicate enrolments
-- Progress values below 0 or above 100
-- Missing or inconsistent fields
-- Empty datasets
-- API or data-loading errors
-
-Logging is used to record processing errors and invalid records.
 
 ## Conclusion
 
